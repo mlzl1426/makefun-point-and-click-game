@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mira and the Memory Lantern — 3 painted scenes, a keeper who remembers, 6 story puzzles</title>
+<link rel="stylesheet" href="src/style.css">
+</head>
+<body>
+<div id="app">
+  <header id="hudBar">
+    <div id="gameTitle">🪔 MIRA &amp; THE MEMORY LANTERN</div>
+    <div id="sceneBadge">🌅 Harbor at Dawn</div>
+    <div id="progressBadge">Puzzles solved 0 / 6</div>
+    <button id="hintButton" type="button">💡 Hint</button>
+    <button id="restartButton" type="button">↻ Restart</button>
+  </header>
+  <main id="stageWrap">
+    <canvas id="sceneCanvas" width="1240" height="512" aria-label="Painted adventure scene. Click a labelled hotspot to walk there and use it."></canvas>
+    <div id="verbCursor" hidden></div>
+    <aside id="objectiveCard">
+      <h2>🎯 Relight the lantern</h2>
+      <ul id="objectiveList"></ul>
+    </aside>
+    <div id="endingBanner" hidden>
+      <div class="endingBig">✨ THE LIGHT REMEMBERS ✨</div>
+      <div class="endingSmall">Every kindness you did tonight is shining in the beam.</div>
+      <button id="playAgainButton" type="button">▶ Play again</button>
+    </div>
+  </main>
+  <section id="bottomBar">
+    <div id="dialogueBox">
+      <div id="speakerName">Keeper Wren</div>
+      <p id="dialogueLine"></p>
+      <div id="choiceRow"></div>
+    </div>
+    <div id="inventoryBox">
+      <div id="inventoryTitle">🎒 INVENTORY <span id="inventoryCount"></span></div>
+      <div id="inventoryStrip"></div>
+      <div id="inventoryHint">Click an item, then click where to use it.</div>
+    </div>
+  </section>
+</div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
